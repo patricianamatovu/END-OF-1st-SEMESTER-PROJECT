@@ -1,0 +1,285 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #FFF1DC;
+  color: #f1e0d5;
+  line-height: 1.6;
+}
+
+header {
+  background-color: #5C3520;
+  padding: 18px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.logo {
+  color: #FFF1DC;
+  margin: 0;
+  font-size: 27px;
+}
+
+nav {
+  display: flex;
+  gap: 22px;
+  flex-wrap: wrap;
+  }
+
+nav a {
+  color: #FFF1DC;
+  text-decoration: none;
+  font-weight: bold;
+  
+}
+
+nav a:hover {
+  color: #E5C29F;
+  text-decoration: underline;
+}
+
+.welcome {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  padding: 55px 8%;
+  background-color: #FFF9F0;
+}
+
+.welcome-text {
+  flex: 1;
+}
+
+.welcome h2 {
+  color: #6B3F25;
+  font-size: 38px;
+  line-height: 1.2;
+}
+
+.welcome img {
+  width: 48%;
+  height: 340px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.welcome-text p,
+.home-message p,
+.page-intro {
+  font-size: 17px;
+  color: #5C3520;
+}
+
+.button {
+  display: inline-block;
+  background-color: #8B5A36;
+  color: #ffffff;
+  border: none;
+  border-radius: 5px;
+  padding: 12px 20px;
+  margin-top: 12px;
+  text-decoration: none;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.button:hover {
+  background-color: #5C3520;
+}
+
+.home-message {
+  text-align: center;
+  padding: 45px 12%;
+  background-color: #EAD7C0;
+}
+
+.home-message h2,
+.page-content h2 {
+  color: #6B3F25;
+}
+
+.page-content {
+  padding: 40px 8%;
+  min-height: auto;
+}
+
+.page-content > h2 {
+  text-align: center;
+  font-size: 32px;
+}
+
+.page-intro {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.menu-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+  margin-top: 25px;
+}
+
+.menu-card {
+  background-color: #FFF9F0;
+  border: 1px solid #D9BFA5;
+  border-radius: 8px;
+  padding: 15px;
+  text-align: center;
+}
+
+.menu-card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.menu-card h3 {
+  color: #6B3F25;
+  margin-bottom: 5px;
+}
+
+.menu-card strong {
+  color: #754727;
+}
+
+.filter-buttons {
+  text-align: center;
+  margin: 25px 0;
+}
+
+.filter-button {
+  padding: 9px 18px;
+  margin: 5px;
+  background-color: #FFF9F0;
+  color: #6B3F25;
+  border: 1px solid #8B5A36;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.filter-button.active,
+.filter-button:hover {
+  background-color: #8B5A36;
+  color: #ffffff;
+}
+
+form label {
+  display: block;
+  margin-top: 12px;
+  font-weight: bold;
+}
+
+form input,
+form textarea {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #B99575;
+  border-radius: 5px;
+  margin-top: 5px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.about-section {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+  background-color: #FFF9F0;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.about-section img {
+  width: 45%;
+  border-radius: 8px;
+}
+
+.about-section h3,
+.contact-info h3 {
+  color: #6B3F25;
+}
+
+.contact-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
+  align-items: start;
+}
+
+.contact-info,
+form {
+  background-color: #FFF9F0;
+  padding: 25px;
+  border-radius: 8px;
+  border: 1px solid #D9BFA5;
+}
+
+.form-note {
+  font-size: 12px;
+  color: #66584D;
+}
+
+.thank-you {
+  text-align: center;
+}
+
+footer {
+  background-color: #5C3520;
+  color: #FFF1DC;
+  text-align: center;
+  padding: 15px;
+  margin-top: 25px;
+}
+
+@media (max-width: 700px) {
+  header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav {
+    justify-content: center;
+    gap: 14px;
+  }
+
+  .welcome,
+  .about-section {
+    flex-direction: column;
+  }
+
+  .welcome img,
+  .about-section img {
+    width: 100%;
+  }
+
+  .welcome h2 {
+    font-size: 30px;
+  }
+
+  .menu-list,
+  .contact-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .page-content {
+    padding: 30px 5%;
+  }
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+}
+
+p{
+  color: #66584D;
+}
+.copyright{
+  color: #E5C29F;
+}
